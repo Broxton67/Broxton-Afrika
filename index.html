@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Africa Strategic Architecture Advisory Sprint™ | Broxton Afrika™</title>
+  <meta name="description" content="A 60-day executive advisory engagement for diaspora investors, institution builders, and Africa-focused leaders. Outcomes, not sessions." />
+
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#121926;
+      --muted:#9aa7b8;
+      --text:#eaf0f7;
+      --brand:#d4af37; /* gold */
+      --brand2:#3fbf8a; /* green accent */
+      --line:rgba(255,255,255,.12);
+      --shadow: 0 12px 40px rgba(0,0,0,.35);
+      --radius:18px;
+      --max:1080px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1200px 700px at 15% 0%, rgba(212,175,55,.18), transparent 60%),
+                  radial-gradient(900px 600px at 85% 20%, rgba(63,191,138,.16), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 70px;}
+    .topbar{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:14px; padding:12px 0 26px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px; text-decoration:none;
+      font-weight:700; letter-spacing:.2px;
+    }
+    .mark{
+      width:38px; height:38px; border-radius:12px;
+      background: linear-gradient(135deg, rgba(212,175,55,.95), rgba(63,191,138,.85));
+      box-shadow: var(--shadow);
+    }
+    .nav{display:flex; gap:14px; flex-wrap:wrap; align-items:center;}
+    .nav a{
+      text-decoration:none; color:var(--muted); font-weight:600; font-size:14px;
+      padding:8px 10px; border-radius:999px; border:1px solid transparent;
+    }
+    .nav a:hover{color:var(--text); border-color:var(--line); background:rgba(255,255,255,.04)}
+    .hero{
+      display:grid; grid-template-columns: 1.2fr .8fr;
+      gap:18px; align-items:stretch;
+      margin-top:8px;
+    }
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr; }
+    }
+    .panel{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow: var(--shadow);
+      padding:26px;
+    }
+    .kicker{
+      display:inline-flex; gap:10px; align-items:center;
+      padding:8px 12px; border:1px solid var(--line);
+      border-radius:999px; color:var(--muted); font-weight:700; font-size:12px;
+      background:rgba(255,255,255,.03);
+      letter-spacing:.4px; text-transform:uppercase;
+    }
+    h1{
+      margin:14px 0 10px; line-height:1.12;
+      font-size:42px;
+    }
+    @media (max-width: 560px){ h1{font-size:34px;} }
+    .lead{color:var(--muted); font-size:16px; margin:10px 0 18px;}
+    .ctaRow{display:flex; flex-wrap:wrap; gap:10px; margin-top:16px;}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      text-decoration:none; font-weight:800; letter-spacing:.2px;
+      padding:12px 14px; border-radius:12px; border:1px solid var(--line);
+      background:rgba(255,255,255,.04);
+      color:var(--text);
+      transition: transform .08s ease, background .2s ease, border-color .2s ease;
+      font-size:14px;
+    }
+    .btn:hover{transform: translateY(-1px); background:rgba(255,255,255,.07); border-color:rgba(255,255,255,.22);}
+    .btnPrimary{
+      background: linear-gradient(135deg, rgba(212,175,55,.92), rgba(212,175,55,.72));
+      color:#101318; border-color: rgba(212,175,55,.35);
+    }
+    .btnPrimary:hover{background: linear-gradient(135deg, rgba(212,175,55,1), rgba(212,175,55,.78));}
+    .mini{
+      display:grid; gap:10px;
+      margin-top:18px;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    @media (max-width: 700px){ .mini{grid-template-columns:1fr;} }
+    .pill{
+      padding:12px 12px; border-radius:14px;
+      border:1px solid var(--line);
+      background:rgba(0,0,0,.18);
+    }
+    .pill b{display:block; font-size:13px; margin-bottom:4px;}
+    .pill span{color:var(--muted); font-size:13px;}
+    .side h2{font-size:18px; margin:0 0 10px;}
+    .side p{color:var(--muted); margin:0 0 14px;}
+    .list{
+      margin:0; padding:0; list-style:none;
+      display:grid; gap:10px;
+    }
+    .li{
+      padding:12px 12px;
+      border-radius:14px; border:1px solid var(--line);
+      background:rgba(255,255,255,.03);
+    }
+    .li strong{display:block; font-size:13px; margin-bottom:2px;}
+    .li small{color:var(--muted); font-size:13px;}
+    .section{margin-top:22px;}
+    .grid2{
+      display:grid; grid-template-columns:1fr 1fr; gap:14px;
+    }
+    @media (max-width: 900px){ .grid2{grid-template-columns:1fr;} }
+    h3{margin:0 0 10px; font-size:16px;}
+    .muted{color:var(--muted);}
+    .bullets{margin:10px 0 0; padding-left:18px; color:var(--muted);}
+    .bullets li{margin:8px 0;}
+    .divider{height:1px; background:var(--line); margin:22px 0;}
+    .callout{
+      border-left:4px solid var(--brand2);
+      padding:12px 14px;
+      background: rgba(63,191,138,.10);
+      border-radius:14px;
+      border:1px solid rgba(63,191,138,.20);
+      color:var(--text);
+    }
+    .footer{
+      margin-top:28px;
+      color:var(--muted);
+      font-size:13px;
+      border-top:1px solid var(--line);
+      padding-top:18px;
+    }
+    .tag{
+      display:inline-flex; padding:6px 10px; border-radius:999px;
+      border:1px solid rgba(212,175,55,.35);
+      background: rgba(212,175,55,.10);
+      color: var(--text);
+      font-size:12px; font-weight:800;
+    }
+    .form{
+      display:grid; gap:10px; margin-top:12px;
+    }
+    label{font-size:12px; color:var(--muted); font-weight:800; letter-spacing:.2px; text-transform:uppercase;}
+    input, textarea, select{
+      width:100%;
+      padding:12px 12px;
+      border-radius:12px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color: var(--text);
+      outline:none;
+      font-size:14px;
+    }
+    textarea{min-height:110px; resize:vertical;}
+    .hint{font-size:12px; color:var(--muted); margin-top:4px;}
+    .note{font-size:12px; color:var(--muted);}
+    .rightBadge{
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      padding:12px 14px; border-radius:14px;
+      border:1px solid rgba(212,175,55,.22);
+      background: rgba(212,175,55,.08);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="#">
+        <span class="mark" aria-hidden="true"></span>
+        <span>Broxton Afrika™</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#who">Who It’s For</a>
+        <a href="#outcomes">Outcomes</a>
+        <a href="#structure">60-Day Structure</a>
+        <a href="#investment">Investment</a>
+        <a href="#apply">Apply</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="overview">
+        <div class="panel">
+          <span class="kicker">60-Day Executive Advisory Engagement</span>
+          <h1>The Africa Strategic Architecture Advisory Sprint™</h1>
+          <p class="lead">
+            A high-trust, high-impact advisory for diaspora investors, institution builders, and Africa-focused leaders who want to
+            deploy capital and build initiatives in Africa with clarity, discipline, and ethical execution.
+          </p>
+
+          <div class="callout">
+            <b>Not coaching.</b> Not “motivation.” Not endless sessions.<br />
+            <span class="muted">This is decision architecture—governance, risk containment, capital sequencing, and execution design.</span>
+          </div>
+
+          <div class="ctaRow">
+            <!-- Replace href with your real booking link / application page -->
+            <a class="btn btnPrimary" href="#apply">Request a Qualification Conversation</a>
+            <a class="btn" href="#outcomes">See Deliverables</a>
+            <!-- Replace with your email -->
+            <a class="btn" href="mailto:info@broxtonafrika.com?subject=Qualification%20Conversation%20Request%20-%20Africa%20Strategic%20Architecture%20Sprint">
+              Email the Team
+            </a>
+          </div>
+
+          <div class="mini" aria-label="At a glance">
+            <div class="pill">
+              <b>Duration</b>
+              <span>60 days (structured phases)</span>
+            </div>
+            <div class="pill">
+              <b>Positioning</b>
+              <span>Strategic Architect & Executive Advisor</span>
+            </div>
+            <div class="pill">
+              <b>Focus</b>
+              <span>Outcomes, not sessions</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="panel side">
+          <div class="rightBadge">
+            <div>
+              <div class="tag">By Application Only</div>
+              <div class="note" style="margin-top:6px;">Limited seats per sprint to preserve discretion and depth.</div>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-weight:900; font-size:16px;">$25K–$100K</div>
+              <div class="note">Investment range</div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <h2>Who This Is Designed For</h2>
+          <p>
+            Leaders and capital deployers who need one trusted place for strategic clarity before moving money, partners, or people.
+          </p>
+
+          <ul class="list">
+            <li class="li">
+              <strong>Diaspora investors</strong>
+              <small>Deploying $250K–$10M into Africa with disciplined staging.</small>
+            </li>
+            <li class="li">
+              <strong>Faith-based leaders</strong>
+              <small>Launching institutions, community programs, or cross-border initiatives.</small>
+            </li>
+            <li class="li">
+              <strong>Education founders</strong>
+              <small>Schools, institutes, training centers, and vocational programs.</small>
+            </li>
+            <li class="li">
+              <strong>Africa-focused NGOs</strong>
+              <small>Governance, alignment, and execution systems for impact.</small>
+            </li>
+            <li class="li">
+              <strong>Travel & relocation entrepreneurs</strong>
+              <small>Building diaspora infrastructure and services with integrity.</small>
+            </li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="section panel" id="who">
+        <h2 style="margin:0 0 10px; font-size:20px; color:var(--brand);">Who It’s For (and Who It’s Not For)</h2>
+
+        <div class="grid2">
+          <div>
+            <h3>Ideal Clients</h3>
+            <ul class="bullets">
+              <li>Decisive, discerning leaders with real timelines (12–36 months).</li>
+              <li>Capital-ready investors seeking risk containment and governance.</li>
+              <li>Institution builders who need sequencing, partner stacks, and decision gates.</li>
+              <li>Teams who want board-ready documentation and ministry-ready language.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Not a Fit</h3>
+            <ul class="bullets">
+              <li>Casual explorers seeking travel tips or general information.</li>
+              <li>Under-capitalized vision without execution capacity.</li>
+              <li>Clients who want someone to “do it all” without accountability.</li>
+              <li>Anyone unwilling to implement disciplined counsel.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section panel" id="outcomes">
+        <h2 style="margin:0 0 10px; font-size:20px; color:var(--brand);">What You Receive (Outcomes, Not Sessions)</h2>
+
+        <div class="grid2">
+          <div>
+            <h3>1) Strategic Clarity Blueprint</h3>
+            <ul class="bullets">
+              <li>Country selection logic (strategy-based, not emotion-based).</li>
+              <li>Sector positioning: education, land, tourism, services, infrastructure.</li>
+              <li>Role definition: investor vs operator vs partner vs advisor.</li>
+              <li>Risk mapping: cultural, legal, financial, political exposure.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>2) Capital Deployment Strategy</h3>
+            <ul class="bullets">
+              <li>Staged deployment plan (what to fund first, second, third).</li>
+              <li>What not to invest in early (common failure patterns).</li>
+              <li>Governance structures that protect capital and mission.</li>
+              <li>Decision gates to pause, pivot, or proceed.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>3) Execution Architecture</h3>
+            <ul class="bullets">
+              <li>Partner stack design and vetting criteria.</li>
+              <li>Sequenced implementation timeline (12–36 months).</li>
+              <li>Operational boundaries and accountability structure.</li>
+              <li>Risk containment through process design.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>4) Advisor & Partner Alignment</h3>
+            <ul class="bullets">
+              <li>How to engage attorneys, ministries, developers, and advisors appropriately.</li>
+              <li>Red flags that expose weak deals early.</li>
+              <li>Questions that test legitimacy and readiness.</li>
+              <li>Ethical alignment and compliance posture.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <h3>5) Final Executive Strategic Brief</h3>
+        <p class="muted" style="margin:0;">
+          A written, board-ready roadmap you can present to investors, ministries, partners, or internal leadership—built to guide
+          real execution, not “vision talk.”
+        </p>
+      </section>
+
+      <section class="section panel" id="structure">
+        <h2 style="margin:0 0 10px; font-size:20px; color:var(--brand);">How the 60 Days Are Structured</h2>
+
+        <div class="grid2">
+          <div class="li">
+            <strong>Phase I — Diagnostic & Positioning (Weeks 1–2)</strong>
+            <small>
+              Deep intake, strategic assessment, reality alignment, and the core problem definition. This is where we remove
+              noise and identify what truly drives outcomes.
+            </small>
+          </div>
+
+          <div class="li">
+            <strong>Phase II — Architecture & Design (Weeks 3–5)</strong>
+            <small>
+              Country + sector architecture, capital sequencing, governance and risk design, partner stack logic, and execution
+              sequencing.
+            </small>
+          </div>
+
+          <div class="li">
+            <strong>Phase III — Decision Readiness (Weeks 6–8)</strong>
+            <small>
+              Final roadmap delivery, Go/No-Go decisions, implementation priorities, and an optional continuation pathway if needed.
+            </small>
+          </div>
+
+          <div class="li">
+            <strong>Engagement Style</strong>
+            <small>
+              High-touch and structured. You are not buying unlimited access—you’re buying senior-level architecture, clarity,
+              and a written execution plan.
+            </small>
+          </div>
+        </div>
+      </section>
+
+      <section class="section panel" id="investment">
+        <h2 style="margin:0 0 10px; font-size:20px; color:var(--brand);">Investment & Selection</h2>
+
+        <div class="grid2">
+          <div>
+            <h3>Investment Range</h3>
+            <p class="muted" style="margin-top:0;">
+              <b style="color:var(--text);">$25,000 – $100,000</b><br/>
+              Pricing is determined by scope, complexity, number of countries, and whether the engagement is institutional or individual.
+            </p>
+            <h3>Capacity</h3>
+            <p class="muted" style="margin-top:0;">
+              Limited to <b style="color:var(--text);">10–20 clients per sprint</b> to preserve discretion and depth.
+            </p>
+          </div>
+
+          <div>
+            <h3>How Clients Are Selected</h3>
+            <p class="muted" style="margin-top:0;">
+              By application only. Acceptance is not guaranteed. The goal is alignment, readiness, and a real implementation horizon.
+            </p>
+            <div class="callout">
+              <b>Important:</b>
+              <span class="muted">
+                Broxton Afrika™ does not sell visas, broker land, or promise returns. We design systems, vet structures, and build decision clarity.
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section panel" id="apply">
+        <h2 style="margin:0 0 10px; font-size:20px; color:var(--brand);">Request a Qualification Conversation</h2>
+        <p class="muted" style="margin-top:0;">
+          If Africa is on your 12–36 month horizon and you want to proceed with clarity, discipline, and ethical execution,
+          submit a request below.
+        </p>
+
+        <!-- This form is a template. Replace action with your form handler (e.g., Formspree, HubSpot, Jotform) -->
+        <form class="form" action="mailto:info@broxtonafrika.com" method="post" enctype="text/plain">
+          <div class="grid2">
+            <div>
+              <label for="name">Full Name</label>
+              <input id="name" name="Full Name" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="Email" type="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+
+          <div class="grid2">
+            <div>
+              <label for="role">You Are Primarily a…</label>
+              <select id="role" name="Primary Role" required>
+                <option value="" selected disabled>Select one</option>
+                <option>Diaspora Investor</option>
+                <option>Faith-based Leader</option>
+                <option>Education Founder</option>
+                <option>NGO / Foundation Leader</option>
+                <option>Travel / Relocation Entrepreneur</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="timeline">Timeline</label>
+              <select id="timeline" name="Timeline" required>
+                <option value="" selected disabled>Select one</option>
+                <option>0–6 months</option>
+                <option>6–12 months</option>
+                <option>12–24 months</option>
+                <option>24–36 months</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid2">
+            <div>
+              <label for="capital">Capital Range (Optional)</label>
+              <select id="capital" name="Capital Range">
+                <option value="" selected>Prefer not to say</option>
+                <option>$250K–$500K</option>
+                <option>$500K–$1M</option>
+                <option>$1M–$5M</option>
+                <option>$5M–$10M+</option>
+              </select>
+              <div class="hint">Used only to scope the engagement appropriately.</div>
+            </div>
+            <div>
+              <label for="countries">Countries of Interest</label>
+              <input id="countries" name="Countries of Interest" placeholder="e.g., Ghana, Rwanda, South Africa, Kenya" />
+            </div>
+          </div>
+
+          <div>
+            <label for="summary">What are you building or deploying?</label>
+            <textarea id="summary" name="Summary" placeholder="Briefly describe your initiative, investment thesis, or relocation/institution goals."></textarea>
+          </div>
+
+          <div class="ctaRow">
+            <button class="btn btnPrimary" type="submit">Submit Request</button>
+            <!-- Replace href with your Calendly/booking link if preferred -->
+            <a class="btn" href="#" onclick="alert('Replace this link with your booking calendar (Calendly/Google).'); return false;">Add Booking Calendar Link</a>
+          </div>
+
+          <p class="note">
+            By submitting, you acknowledge this is an advisory engagement (not legal or financial advice). You will be contacted if there is mutual fit and availability.
+          </p>
+        </form>
+      </section>
+
+      <footer class="footer">
+        © <span id="year"></span> Broxton Afrika™ Tour & Relocation. All rights reserved.
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
